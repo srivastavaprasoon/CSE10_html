@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f0f5fc;
+}
+
+.container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 5px;
+    background: white;
+    border: 4px solid #214d7b;
+    border-radius: 15px;
+}
+
+header {
+    background: #102f55;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 12px;
+}
+
+p { color: #38516e; margin: 15px 25px; }
+
+form {
+    width: 65%;
+    margin: 15px auto 35px;
+    padding: 20px 45px;
+    background: #f7faff;
+    border: 2px solid #c5d9ef;
+    border-radius: 12px;
+}
+
+h2 { color: #102f55; }
+
+.row {
+    display: flex;
+    align-items: center;
+    margin: 6px 0;
+}
+
+.row label {
+    width: 180px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    flex: 1;
+    padding: 7px;
+    border: 1px solid #8daed2;
+    border-radius: 5px;
+}
+
+.gender {
+    flex: 1;
+    padding: 7px;
+    border: 1px solid #8daed2;
+    border-radius: 5px;
+    background: white;
+}
+
+.gender label {
+    width: auto;
+    font-weight: normal;
+}
+
+.gender input { flex: none; }
+
+.buttons { text-align: right; margin-top: 10px; }
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit { background: #1675d1; }
+.reset { background: #596b80; }
+button:hover { opacity: 0.8; }
+
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Student Registration Form</h1>
+</header>
+
+<p>Complete the form below to register for your chosen programme.</p>
+
+<form>
+    <h2>Student Registration</h2>
+
+    <div class="row">
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter your full name">
+    </div>
+
+    <div class="row">
+        <label>Email Address</label>
+        <input type="email" placeholder="name@example.com">
+    </div>
+
+    <div class="row">
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter mobile number">
+    </div>
+
+    <div class="row">
+        <label>Date of Birth</label>
+        <input type="date">
+    </div>
+
+    <div class="row">
+        <label>Gender</label>
+        <div class="gender">
+            <label><input type="radio" name="g"> Male</label>
+            <label><input type="radio" name="g"> Female</label>
+            <label><input type="radio" name="g"> Other</label>
+        </div>
+    </div>
+
+    <div class="row">
+        <label>Course</label>
+        <select>
+            <option>Select a course</option>
+            <option>B.Tech</option>
+           <option>BCA</option>
+            <option>MCA</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <label>Address</label>
+        <textarea rows="1" placeholder="Enter your complete address"></textarea>
+    </div>
+
+    <div class="row">
+        <label>Upload Photograph</label>
+        <input type="file" accept="image/*">
+    </div>
+
+    <div class="buttons">
+        <button class="submit" type="submit">Submit</button>
+        <button class="reset" type="reset">Reset</button>
+    </div>
+
+</form>
+</div>
+<p>Submitted by:</p>
+<p>Name:Prasoon Srivastava</p>
+<p>Admission no:2026B01010694</p>
+</body>
+</html>
