@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCart - Online Shopping</title>
+  <link rel="stylesheet" href="Project.css">
+</head>
+<body id="top">
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <a href="#top" class="logo">🛒 Smart<span>Cart</span></a>
+
+    <div class="location">
+      Deliver to
+      <strong>Bengaluru 560001</strong>
+    </div>
+
+    <form class="search-bar" action="#electronics">
+      <input type="text" placeholder="Search SmartCart for mobiles, laptops, home...">
+      <button type="submit">Search</button>
+    </form>
+
+    <nav class="nav-links">
+      <a href="#footer">Account</a>
+      <a href="#deals">Deals</a>
+      <a href="#cart-popup" class="cart-link">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <!-- Secondary Menu Bar -->
+  <nav class="menu-bar">
+    <a href="#products">All Products</a>
+    <a href="#deals">Today's Deals</a>
+    <a href="#electronics">Electronics</a>
+    <a href="#home">Home &amp; Kitchen</a>
+    <a href="#fashion">Fashion</a>
+    <a href="#footer">Customer Care</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="container" id="products">
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Big SmartFest Sale on SmartCart!</h1>
+        <p>Save up to 40% on smartphones, headphones, kitchen appliances, and everyday fashion. Free delivery on your first order.</p>
+        <a href="#deals" class="btn">Shop Today's Deals</a>
+      </div>
+      <img src="assets/hero-tech.jpg" alt="SmartCart Electronics Banner" class="hero-image">
+    </section>
+
+    <!-- Category Quick Links -->
+    <section class="categories">
+      <a href="#deals" class="cat-box">
+        <span>⚡</span>
+        Today's Deals
+      </a>
+      <a href="#electronics" class="cat-box">
+        <span>📱</span>
+        Electronics
+      </a>
+      <a href="#home" class="cat-box">
+        <span>☕</span>
+        Home &amp; Kitchen
+      </a>
+      <a href="#fashion" class="cat-box">
+        <span>👟</span>
+        Fashion
+      </a>
+    </section>
+
+    <!-- Today's Deals Section -->
+    <section class="section" id="deals">
+      <h2 class="section-title">Today's Top Deals</h2>
+      <div class="product-grid">
+        <div class="card">
+          <span class="badge">38% OFF</span>
+          <img src="assets/prod-headphones.jpg" alt="Wireless Headphones">
+          <h3>AuraSound Wireless Headphones</h3>
+          <div class="rating">★★★★★ <span>(3,420)</span></div>
+          <div class="price">₹12,999 <span class="old-price">₹20,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <span class="badge">40% OFF</span>
+          <img src="assets/prod-airfryer.jpg" alt="Digital Air Fryer">
+          <h3>ChefCrisp 6.5L Digital Air Fryer</h3>
+          <div class="rating">★★★★★ <span>(4,890)</span></div>
+          <div class="price">₹5,999 <span class="old-price">₹9,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <span class="badge">36% OFF</span>
+          <img src="assets/prod-watch.jpg" alt="Smartwatch">
+          <h3>PulseFit AMOLED Smartwatch</h3>
+          <div class="rating">★★★★☆ <span>(1,945)</span></div>
+          <div class="price">₹8,999 <span class="old-price">₹13,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <span class="badge">40% OFF</span>
+          <img src="assets/prod-sneakers.jpg" alt="Running Shoes">
+          <h3>StrideFlow Knit Running Shoes</h3>
+          <div class="rating">★★★★☆ <span>(2,870)</span></div>
+          <div class="price">₹2,999 <span class="old-price">₹4,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Electronics Section -->
+    <section class="section" id="electronics">
+      <h2 class="section-title">Electronics &amp; Gadgets</h2>
+      <div class="product-grid">
+        <div class="card">
+          <img src="assets/prod-phone.jpg" alt="5G Smartphone">
+          <h3>NovaX 15 Pro 5G (256GB)</h3>
+          <div class="rating">★★★★★ <span>(5,180)</span></div>
+          <div class="price">₹64,999 <span class="old-price">₹79,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-laptop.jpg" alt="Silver Laptop">
+          <h3>AeroBook Air 14" Laptop</h3>
+          <div class="rating">★★★★★ <span>(2,110)</span></div>
+          <div class="price">₹74,990 <span class="old-price">₹99,990</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-keyboard.jpg" alt="Mechanical Keyboard">
+          <h3>KeyForge Wireless Keyboard</h3>
+          <div class="rating">★★★★★ <span>(1,630)</span></div>
+          <div class="price">₹4,999 <span class="old-price">₹7,499</span></div>
+          <div class="delivery">FREE Delivery in 2 days</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-camera.svg" alt="Mirrorless Camera">
+          <h3>Lumina Z5 4K Camera Kit</h3>
+          <div class="rating">★★★★★ <span>(940)</span></div>
+          <div class="price">₹54,999 <span class="old-price">₹69,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Home & Fashion Section -->
+    <section class="section" id="home">
+      <h2 class="section-title" id="fashion">Home, Kitchen &amp; Fashion</h2>
+      <div class="product-grid">
+        <div class="card">
+          <img src="assets/prod-espresso.jpg" alt="Espresso Machine">
+          <h3>BaristaCraft Espresso Maker</h3>
+          <div class="rating">★★★★★ <span>(1,260)</span></div>
+          <div class="price">₹14,999 <span class="old-price">₹22,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-speaker.svg" alt="Smart Speaker">
+          <h3>EchoNest Smart Speaker</h3>
+          <div class="rating">★★★★☆ <span>(6,410)</span></div>
+          <div class="price">₹4,499 <span class="old-price">₹6,999</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-backpack.jpg" alt="Laptop Backpack">
+          <h3>NomadPack 28L Backpack</h3>
+          <div class="rating">★★★★★ <span>(3,105)</span></div>
+          <div class="price">₹2,499 <span class="old-price">₹4,299</span></div>
+          <div class="delivery">FREE Delivery Tomorrow</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+
+        <div class="card">
+          <img src="assets/prod-chronograph.svg" alt="Leather Watch">
+          <h3>ChronoLux Analog Watch</h3>
+          <div class="rating">★★★★★ <span>(1,490)</span></div>
+          <div class="price">₹6,999 <span class="old-price">₹11,499</span></div>
+          <div class="delivery">FREE Delivery in 2 days</div>
+          <a href="#cart-popup" class="add-btn">Add to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Shop on SmartCart -->
+    <section class="features">
+      <div class="feature-box">
+        <h3>🚚 Free Fast Delivery</h3>
+        <p>Next-day shipping on all SmartCart top picks.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🔄 Easy 10-Day Returns</h3>
+        <p>Simple doorstep replacement and quick refunds.</p>
+      </div>
+      <div class="feature-box">
+        <h3>🔒 100% Secure Payments</h3>
+        <p>Pay with Card, UPI, or Cash on Delivery.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Simple Pure-CSS Cart Popup -->
+  <div id="cart-popup" class="cart-popup">
+    <div class="popup-box">
+      <h2>✓ Added to SmartCart!</h2>
+      <p>Your item is ready for checkout. Enjoy free shipping on orders over ₹499.</p>
+      <a href="#products" class="btn">Continue Shopping</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Get to Know Us</h4>
+        <ul>
+          <li><a href="#top">About SmartCart</a></li>
+          <li><a href="#deals">Today's Deals</a></li>
+          <li><a href="#electronics">Electronics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Shop Categories</h4>
+        <ul>
+          <li><a href="#electronics">Mobiles &amp; Laptops</a></li>
+          <li><a href="#home">Home &amp; Kitchen</a></li>
+          <li><a href="#fashion">Shoes &amp; Watches</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Help</h4>
+        <ul>
+          <li><a href="#cart-popup">Your Cart</a></li>
+          <li><a href="#products">Returns &amp; Refunds</a></li>
+          <li><a href="#top">Back to Top</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SmartCart. Built with HTML &amp; CSS.</p>
+      <p class="submitted-by">
+        Submitted by<br>
+        Name:Prasoon Srivastava<br>
+        Admission no:2026B01010694
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
